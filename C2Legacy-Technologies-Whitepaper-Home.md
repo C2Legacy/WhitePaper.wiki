@@ -1,5 +1,5 @@
  
-### C2Legacy Technologies Abstract
+### C2Legacy Technologies Whitepaper
 Gaining access to a family member’s bank account after their death is reasonably easy: every jurisdiction has clear rules governing probate of assets and unless a dispute arises (usually between the family members), the process is straightforward.
 This is not the case for cryptocurrency wallets.  These wallets are normally unregulated and/or regulated by digital media laws and are extremely difficult for non-cryptocurrency savvy or non-technology savvy executors.  
 New and improved technology, combined with a user-friendly interface, we can now make this possible. C2Legacy will use the smart contracts built upon the Ethereum platform to create C2L ERC-20 Tokens. We have major ambitions for this sector that has the potential to fundamentally transform the way “after-life” cryptocurrency estate and asset distribution can be done across the world.
