@@ -1,10 +1,13 @@
  
 ### C2Legacy Technologies Whitepaper
 Gaining access to a family member’s bank account after their death is reasonably easy: every jurisdiction has clear rules governing probate of assets and unless a dispute arises (usually between the family members), the process is straightforward.
+
 This is not the case for cryptocurrency wallets.  These wallets are normally unregulated and/or regulated by digital media laws and are extremely difficult for non-cryptocurrency savvy or non-technology savvy executors.  
 New and improved technology, combined with a user-friendly interface, we can now make this possible. C2Legacy will use the smart contracts built upon the Ethereum platform to create C2L ERC-20 Tokens. We have major ambitions for this sector that has the potential to fundamentally transform the way “after-life” cryptocurrency estate and asset distribution can be done across the world.
+
 C2Legacy will become the proven utility for cryptocurrency estate and wealth transfer trusted by families and preferred by business - when that happens, the potential of digital currency’s planned futures becomes dynamic.  The purpose of which is to secure and maintain over generations an immutable record of one’s cryptocurrency holdings and inheritance for everyone without a need for probate in sovereign court.
 At the heart of C2Legacy’s approach is the desire to plan for the digital currency future…for entrepreneurs, businesses of all shapes and sizes, and the everyman.
+
 This whitepaper demonstrates how C2Legacy works, and our vision for the future of digital currency.
 The C2Legacy platform is under development and we are raising funds for our Pre-ICO which will facilitate the funding to complete the platform for our initial Beta release.
 
@@ -20,6 +23,7 @@ C2Legacy is a utility service designed for death verification and efficient post
 C2Legacy will use technology built upon the Ethereum platform to take advantage of decentralized applications (Dapps) and soft services to assist both technology savvy and the average user who may inherit cryptocurrency from a loved one.  There have been numerous situations recently where parents or siblings have “discovered” strange numbers left in Safe Deposit boxes or found on computers, only to discover later that these “strange numbers” where actually private keys to a cryptocurrency wallet.  
 
 C2Legacy’s subscription based soft services will allow users to meet with someone who can assist with the setup and retrieval of cryptocurrency assets.  Also, technology savvy/cryptocurrency savvy users will be able to integrate their wallets with the C2Legacy decentralized application.  C2Legacy will allow technology savvy/cryptocurrency savvy users the benefit of proof of stake by allowing these users to become legacy full node owners, who will have stake in the governance of the C2L token and a decreased subscription amount.  The Proof of Stake capabilities will become available with the Casper release of Ethereum. Casper is a new protocol which will transition Ethereum from Proof Of Work towards Proof Of State. 
+
 Through our Soft Services, users will be able to:
 ●	Obtain assistance with setting up their will
 ●	Obtain assistance with setting up their hard wallets
